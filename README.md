@@ -107,6 +107,3 @@ We welcome contributions! Please follow these steps to contribute:
 4.  Push your changes to your fork.
 5.  Create a pull request to the `main` branch of the original repository.
 
-## License
-
-This project is licensed under the MIT License.
